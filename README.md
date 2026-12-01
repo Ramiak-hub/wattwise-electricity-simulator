@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WattWise ⚡ — Electricity Bill Estimator
 
 Flutter app (CSCI410 – Mobile Application, Fall 2026-2027) that estimates a
@@ -22,3 +23,7 @@ no database, no internet or account needed.
 - `lib/appliance.dart` – data model passed between the pages
 - `lib/calculator.dart` – formulas and input validation
 - `test/calculator_test.dart` – unit tests (normal, empty, invalid, zero/negative)
+=======
+# wattwise-electricity-estimator
+This is an application about an electricity bill simulator that can help the people to enter their usage of electricity on different machines.This will help them find out their electricity bill at the end of the month.
+>>>>>>> b1ae9f6d21488dc106e3c3643556b2feee748aca
